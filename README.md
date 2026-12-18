@@ -8,7 +8,7 @@ I'm a Software Engineering student learning by building small projects and pract
 
 **Tech & Tools**
 
-Java · C++ (Arduino)
+Java · C++ (Arduino) · C · Python
 
 <!-- Connect-->
 
