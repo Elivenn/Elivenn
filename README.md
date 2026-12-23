@@ -7,6 +7,7 @@ I'm a Software Engineering student learning by building small projects and pract
 - Building small electronics & sensor projects with Arduino UNO & ESP32 ([arduino-projects](https://github.com/Elivenn/arduino-projects))
 
 **Tech & Tools**
+
 Java · C · Python · C++ (Arduino / ESP32)
 
 <!-- Connect-->
